@@ -5,3 +5,5 @@ broadcast/
 __pycache__/
 .env
 *.key
+packages/equinight/engine.mjs
+packages/equinight/LICENSE

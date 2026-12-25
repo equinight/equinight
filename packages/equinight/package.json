@@ -1,0 +1,18 @@
+{
+  "name": "equinight",
+  "version": "0.1.0",
+  "description": "Replay a night of stock prices in a liquidity pool: what fast bots take from an ordinary pool, and what one price for everyone leaves them.",
+  "keywords": ["amm", "batch-auction", "mev", "lvr", "liquidity", "simulation", "stock-tokens"],
+  "homepage": "https://equinight.xyz",
+  "repository": { "type": "git", "url": "git+https://github.com/equinight/equinight.git", "directory": "packages/equinight" },
+  "bugs": "https://github.com/equinight/equinight/issues",
+  "license": "MIT",
+  "type": "module",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.mjs" } },
+  "types": "./index.d.ts",
+  "bin": { "equinight": "cli.mjs" },
+  "files": ["index.mjs", "index.d.ts", "engine.mjs", "cli.mjs"],
+  "engines": { "node": ">=18" },
+  "sideEffects": false,
+  "scripts": { "prepack": "node copy.mjs", "test": "node copy.mjs && node --test" }
+}

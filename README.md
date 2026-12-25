@@ -43,6 +43,7 @@ npm run chain       # a private chain with the contracts, a keeper and three pra
 | `contracts/src` | `BatchPool` (rounds and liquidity), `ClearingMath` (the one price), `SessionClock` (trading days), `OracleAdapter` (outside prices, checked against a Chainlink feed when one is set) |
 | `sim` | The Python simulator and the reference the contracts are tested against |
 | `engine` | The same replay in JavaScript, used on the website |
+| `packages/equinight` | The replay as a small npm package |
 | `app/services` | The keeper that reports prices and settles rounds, and the practice chain |
 
 The website's own source is not in this repository.
