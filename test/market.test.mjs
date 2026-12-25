@@ -1,0 +1,5 @@
+import { test } from "node:test"; import assert from "node:assert/strict"; import { agree, sharePrice } from "../app/services/market.mjs";
+test("the middle of agreeing markets", () => { assert.equal(agree([140, 140.1, 139.9, 140.2, 139.8]), 140); assert.equal(agree([140, 140.2, NaN, 140.1, undefined]), 140.1); });
+test("one or two broken markets can't move it", () => { assert.equal(agree([140, 140.1, 139.9, 14, 1400]), 140); assert.equal(agree([140, 140, 140, 500, 500]), 140); });
+test("no price without three that agree", () => { assert.equal(agree([140, 140.1]), null); assert.equal(agree([140, 150, 160, 170, 180]), null); assert.equal(agree([140, 140, 150, 150]), null); assert.equal(agree([0, -1, NaN, Infinity, 140]), null); });
+test("a market that is down is skipped, and silence is null", async () => { const up = async () => 140, down = async () => { throw Error("down"); }; assert.equal(await sharePrice(undefined, { a: up, b: up, c: up, d: down }), 140); assert.equal(await sharePrice(undefined, { a: up, b: up, c: down }), null); });

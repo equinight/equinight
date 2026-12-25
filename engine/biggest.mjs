@@ -1,0 +1,2 @@
+// The biggest overnight move on record for each stock: these fill the strip under the hero.
+import { readFileSync, writeFileSync } from "node:fs"; const out = ["NVDA", "TSLA", "META", "AAPL", "AMZN", "GOOGL", "SPY"].map((s) => { const N = JSON.parse(readFileSync(`web/data/${s}.json`)), g = (n) => n.g.at(-1) / n.p0 - 1, n = N.reduce((a, b) => Math.abs(g(b)) > Math.abs(g(a)) ? b : a); return { s, f: n.f, t: n.t, gap: +g(n).toFixed(4), real: !!n.real }; }); writeFileSync("web/data/biggest.json", JSON.stringify(out)); console.table(out);

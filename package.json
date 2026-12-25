@@ -1,0 +1,19 @@
+{
+  "name": "equinight",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/engine.test.mjs test/keeper.test.mjs test/market.test.mjs",
+    "replay": "node engine/cli.mjs",
+    "chain": "node app/services/local.mjs",
+    "peek": "node app/services/peek.mjs",
+    "keeper": "node app/services/keeper.mjs"
+  },
+  "dependencies": {
+    "viem": "2.58.14"
+  },
+  "devDependencies": {
+    "@openzeppelin/contracts": "5.6.1"
+  }
+}

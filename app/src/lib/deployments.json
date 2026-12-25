@@ -1,0 +1,19 @@
+{
+  "31337": {
+    "pool": "0xdc64a140aa3e981100a9beca4e685f962f0cf6c9",
+    "oracle": "0xcf7ed3acca5a467e9e704c703e8d87f634fb0fc9",
+    "clock": "0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+    "stock": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+    "quote": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+    "block": 0
+  },
+  "46630": {
+    "v": 2,
+    "pool": "0xD9E4088Ef1b124Ba4F749Ce053bd4Dc65Aa0a1f2",
+    "oracle": "0x8ed9eaDA78e3d693666555CDF78E2dB10Fb32BC9",
+    "clock": "0xa0f8e3cd6929A7961BF7d37C16875Fd24eD22D1E",
+    "stock": "0x125C6A7F6b9d509b3A86eE257f28579bB3690348",
+    "quote": "0xe71930Ec327245103AC316Aa2C2E43B8F3C15b07",
+    "block": 169066918
+  }
+}

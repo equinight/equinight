@@ -1,0 +1,21 @@
+[profile.default]
+src = "contracts/src"
+test = "contracts/test"
+script = "contracts/script"
+out = "out"
+libs = ["lib", "node_modules"]
+remappings = ["@openzeppelin/=node_modules/@openzeppelin/", "forge-std/=lib/forge-std/src/"]
+solc = "0.8.30"
+evm_version = "cancun"
+optimizer = true
+optimizer_runs = 1000
+via_ir = true
+fs_permissions = [{ access = "read", path = "./contracts/test/data" }, { access = "write", path = "./web/data" }]
+
+[fuzz]
+runs = 1000
+
+[invariant]
+runs = 64
+depth = 120
+fail_on_revert = false
