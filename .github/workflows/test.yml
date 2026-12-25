@@ -6,10 +6,10 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with: { node-version: 24 }
       - uses: foundry-rs/foundry-toolchain@v1
       - run: npm ci --ignore-scripts
+      - run: forge test # also builds what the keeper tests read
       - run: npm test
-      - run: forge test
