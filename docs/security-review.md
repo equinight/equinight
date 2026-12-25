@@ -25,4 +25,10 @@ Done on 25 and 26 December 2026 by reading, testing and separate AI-assisted rea
 4. If the chain stops during the opening window, bonds of that round are lost.
 5. The issuer of the real NVIDIA token can pause it, block an address, burn balances and change its code. The pool stops taking orders when tokens are missing, but it cannot bring them back, and then the first to withdraw is served first.
 6. Someone with enough money can still take a whole round. It costs 10% of their bonds every time.
-7. No third-party audit.
+7. Tokens sent straight to the pool address, instead of through `deposit`, are lost. There is no rescue function.
+8. A bond lost while nobody but the locked first deposit holds liquidity stays in the pool for good.
+9. If the issuer ships a stock token whose `balanceOf` answers with empty data, rounds can't settle and money inside the pool is stuck until that is repaired. Free balances of the other token still come out.
+10. After a price jump of about a third, the reporter alone can't report any more and the owner has to. Rounds cancel with money back until then.
+11. A trader who opens last has seen the orders opened before, and can choose to lose the bond instead of opening.
+12. A deposit made just before sealing is public and can hint at the order.
+13. No third-party audit.

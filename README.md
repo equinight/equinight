@@ -16,7 +16,7 @@ In our simulation of 889 stock nights, bots took $101 a night from an ordinary $
 
 ## How a round works
 
-1. **Seal.** A trader posts a hash of the order and a bond. Nobody can see the side, size or limit.
+1. **Seal.** A trader posts a hash of the order and a bond. The side, size and limit stay sealed until the reveal. A deposit made just before it is public and can hint at them, so deposit earlier or in round amounts.
 2. **Open.** After the window closes, everyone opens their order. An order that stays sealed loses its bond to the pool.
 3. **Settle.** The first outside price after the round sets a 5% band. All orders and the pool itself trade at one price inside it.
 
